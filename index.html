@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>HerdAI 2 - Premium Herding Simulation</title>
+  <meta name="description"
+    content="Experience the art of herding with advanced AI sheep in a premium, mobile-first simulation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="ui-container">
+      <header class="glass-panel stats-header">
+        <div class="stats">
+          <div class="stat-item">
+            <span class="label">LEVEL</span>
+            <span class="value" id="level-number">1</span>
+          </div>
+          <div class="stat-item">
+            <span class="label">SHEEP HERDED</span>
+            <span class="value" id="herded-count">0/10</span>
+          </div>
+          <div class="stat-item">
+            <span class="label">TIME</span>
+            <span class="value" id="timer">00:00</span>
+          </div>
+        </div>
+        <button id="settings-btn" class="glass-btn icon-btn" aria-label="Settings">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M12.22 2a1 1 0 0 1 .97.75l.43 1.73a9.98 9.98 0 0 1 1.47.85l1.68-.61a1 1 0 0 1 1.18.44l1.13 1.96a1 1 0 0 1-.23 1.22l-1.42 1.11c.03.35.05.7.05 1.05s-.02.7-.05 1.05l1.42 1.11a1 1 0 0 1 .23 1.22l-1.13 1.96a1 1 0 0 1-1.18.44l-1.68-.61a9.98 9.98 0 0 1-1.47.85l-.43 1.73a1 1 0 0 1-.97.75h-2.44a1 1 0 0 1-.97-.75l-.43-1.73a9.98 9.98 0 0 1-1.47-.85l-1.68.61a1 1 0 0 1-1.18-.44l-1.13-1.96a1 1 0 0 1 .23-1.22l1.42-1.11c-.03-.35-.05-.7-.05-1.05s.02-.7.05-1.05l-1.42-1.11a1 1 0 0 1-.23-1.22l1.13-1.96a1 1 0 0 1 1.18-.44l1.68.61c.42-.35.91-.64 1.47-.85l.43-1.73a1 1 0 0 1 .97-.75h2.44ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" />
+          </svg>
+        </button>
+      </header>
+
+    </div>
+
+    <div id="loading-screen" class="overlay">
+      <div class="loader"></div>
+      <p>Initializing Herd...</p>
+    </div>
+
+    <div id="modal-container" class="overlay hidden">
+      <div class="glass-panel modal">
+        <h2 id="modal-title">Level Complete!</h2>
+        <p id="modal-message">Success message goes here.</p>
+        <div class="modal-actions">
+          <button id="modal-cancel" class="btn-secondary">Cancel</button>
+          <button id="modal-confirm" class="btn-primary">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
