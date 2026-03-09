@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/herdai2-ag-only/sw.js', { scope: '/herdai2-ag-only/' })})}
